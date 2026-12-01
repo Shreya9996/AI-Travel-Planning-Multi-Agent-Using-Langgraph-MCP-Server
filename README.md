@@ -6,6 +6,21 @@ The application simplifies travel planning by combining flight information, weat
 
 ---
 
+<img width="1361" height="658" alt="image" src="https://github.com/user-attachments/assets/c1f49d08-2387-448b-a8c7-d749bfd2a1e8" />
+
+
+<img width="1357" height="630" alt="image" src="https://github.com/user-attachments/assets/717e0ae2-87fa-4f06-a1dc-f939f4d30c7b" />
+
+
+<img width="1355" height="642" alt="image" src="https://github.com/user-attachments/assets/ec1b0176-9102-4fdd-a2c3-11db04334bd4" />
+
+<img width="1365" height="678" alt="image" src="https://github.com/user-attachments/assets/dd693598-7674-4721-84ee-44210098ff46" />
+
+
+<img width="1363" height="674" alt="image" src="https://github.com/user-attachments/assets/d289945b-d4f9-40cd-9739-90dc2f749a30" />
+
+
+
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
